@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+
+# AWS credentials and keys
+*.pem
+*.key
+.aws/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+
+# VS Code
+.vscode/

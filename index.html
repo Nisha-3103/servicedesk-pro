@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ServiceDesk Pro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>ServiceDesk Pro</h1>
+    <p>IT Support Ticket Management System</p>
+    <span>Version 1.0.0</span>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#create">Create Ticket</a>
+    <a href="#tickets">My Tickets</a>
+</nav>
+
+<main>
+
+    <section id="home">
+        <h2>Welcome to ServiceDesk Pro</h2>
+        <p>
+            Report IT issues and track support requests.
+        </p>
+        <a href="#create">Raise a Support Ticket</a>
+    </section>
+
+    <section id="services">
+        <h2>IT Service Catalogue</h2>
+
+        <div class="services">
+            <div>Laptop Support</div>
+            <div>Network Issues</div>
+            <div>Email Support</div>
+            <div>Software Issues</div>
+            <div>Printer Support</div>
+            <div>Access Requests</div>
+        </div>
+    </section>
+
+    <section id="create">
+        <h2>Create Support Ticket</h2>
+
+        <form id="ticketForm">
+
+            <label for="employee">Employee ID</label>
+            <input type="text"
+                   id="employee"
+                   placeholder="EMP001"
+                   required>
+
+            <label for="category">Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option>Laptop</option>
+                <option>Network</option>
+                <option>Email</option>
+                <option>Software</option>
+                <option>Printer</option>
+                <option>Access</option>
+            </select>
+
+            <label for="subject">Subject</label>
+            <input type="text"
+                   id="subject"
+                   required>
+
+            <label for="description">Description</label>
+            <textarea id="description"
+                      required></textarea>
+
+            <label for="impact">Impact</label>
+            <select id="impact" required>
+                <option value="">Select Impact</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <button type="submit">
+                Submit Ticket
+            </button>
+        </form>
+
+        <p id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="tickets">
+        <h2>My Support Tickets</h2>
+
+        <label for="statusFilter">Filter by Status</label>
+        <select id="statusFilter">
+            <option value="">All</option>
+            <option>Open</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+            <option>Closed</option>
+        </select>
+
+        <label for="categoryFilter">Filter by Category</label>
+        <select id="categoryFilter">
+            <option value="">All</option>
+            <option>Laptop</option>
+            <option>Network</option>
+            <option>Email</option>
+            <option>Software</option>
+            <option>Printer</option>
+            <option>Access</option>
+        </select>
+
+        <label for="referenceFilter">
+            Search Ticket Reference
+        </label>
+
+        <input type="text"
+               id="referenceFilter"
+               placeholder="Enter ticket reference">
+
+        <div id="ticketList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>ServiceDesk Pro | Version 1.0.0</p>
+</footer>
+
+</body>
+</html>
